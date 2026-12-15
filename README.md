@@ -3,6 +3,18 @@
 Companion repository for the preprint *A Sharp Dimension Dichotomy for Rank-Deficiency Bounds
 under Random Linear Scrambling* (Samuil Petkov).
 
+<!-- mathematical-illustration -->
+## Why does a third coordinate change the odds of cancellation?
+
+A digital net estimates an integral by averaging values at carefully spaced points. On those points a pattern of $+1$ and $-1$ signs can look exactly like a constant, so averaging fails to cancel it. Randomly scrambling the binary digits helps. But how often can $r$ independent patterns of this kind, called Walsh frequencies, **all** survive the same scramble?
+
+For a net of $2^m$ points, each bit of rank deficiency doubles the worst joint survival probability relative to $2^{-mr}$. At $m=16$ and $r=8$, reading the bits forward in one coordinate and backward in the other costs exactly 8 bits. In three dimensions every design loses at least 44. Petkov answers Zexin Pan’s question for infinite-precision binary linear scrambling. A uniform bound of $C r \log_2(m+1)$ on the deficiency is achievable exactly in dimensions one and two.
+
+![Two growing grids show a diagonal of lost bits in two dimensions and a triangular lower bound in three.](docs/intuition/motion.gif)
+
+At $m=2r$, each bright square counts one bit of the exact deficiency for the identity and reversal pair or of the universal lower bound in three dimensions. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Contents
 
 | File | What it is |
